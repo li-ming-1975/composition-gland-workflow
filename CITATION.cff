@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "A portable composition-correction workflow for bulk gland transcriptomes, validated across human lacrimal, conjunctival and salivary tissue"
+message: "If you use this software, please cite the Zenodo record."
+type: software
+version: v1.0
+date-released: 2026-12-16
+authors:
+  - given-names: Saoyi
+    family-names: Mei
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Lei
+    family-names: Qin
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Yuxin
+    family-names: Fan
+    affiliation: "Nanfang Hospital, Southern Medical University, Guangzhou 510515, China"
+  - given-names: Lin
+    family-names: Wan
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Huahong
+    family-names: Zhong
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Huili
+    family-names: Jia
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Chun
+    family-names: Zhan
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Fangwei
+    family-names: Ying
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Li
+    family-names: Yu
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+  - given-names: Ming
+    family-names: Li
+    orcid: "0000-0002-0062-2390"
+    affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+license: MIT
+# doi: 10.5281/zenodo.XXXXXXX   # fill in after Zenodo archive
+# url:  https://github.com/<your-org>/composition-gland-workflow

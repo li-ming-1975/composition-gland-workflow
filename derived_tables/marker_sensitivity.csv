@@ -1,0 +1,4 @@
+﻿config,n_markers,Acinar_normal,Acinar_infl,Acinar_p,Ductal_normal,Ductal_infl,Ductal_p,Immune_normal,Immune_infl,Immune_p,Myoepithelial/stromal_normal,Myoepithelial/stromal_infl,Myoepithelial/stromal_p
+stringent(0.7/2.5/5/top25),51,0.575,-0.096,0.089,0.338,-0.056,0.332,-0.568,0.095,0.079,0.206,-0.034,0.457
+relaxedA(0.6/1.8/3/top20),67,0.586,-0.098,0.095,0.44,-0.073,0.161,-0.568,0.095,0.074,0.172,-0.029,0.528
+relaxedB(0.55/1.5/2/top20),67,0.586,-0.098,0.095,0.459,-0.076,0.219,-0.54,0.09,0.069,0.203,-0.034,0.361

@@ -1,0 +1,41 @@
+{
+ "GSE173808": {
+  "n": 115,
+  "acinar_vs_cd45": [
+   -0.039909868584355246,
+   0.6774959786506788
+  ]
+ },
+ "GSE40611": [
+  {
+   "compartment": "acinar",
+   "median_diff": -0.099,
+   "cohen_d": -0.13,
+   "p": 0.37809652033141794
+  },
+  {
+   "compartment": "duct",
+   "median_diff": -0.388,
+   "cohen_d": -0.5,
+   "p": 0.22504056607941236
+  },
+  {
+   "compartment": "myoepi",
+   "median_diff": -0.357,
+   "cohen_d": -0.61,
+   "p": 0.2095834911314125
+  },
+  {
+   "compartment": "immune",
+   "median_diff": 0.275,
+   "cohen_d": 0.44,
+   "p": 0.021925082874479803
+  },
+  {
+   "compartment": "stroma",
+   "median_diff": 0.824,
+   "cohen_d": 1.3,
+   "p": 0.00023215838199185665
+  }
+ ]
+}

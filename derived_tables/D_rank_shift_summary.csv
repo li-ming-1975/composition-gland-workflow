@@ -1,0 +1,5 @@
+tissue,dataset,n,genes_tested,genes_adjusted,excluded_r2,spearman_rank_raw_vs_adj,top100_moved_up_gt50,top50_fell_below_500_or_excluded,median_abs_shift_top100
+Lacrimal GSE105149,lacrimal,49,22189,21406,783,0.387,3,3,155.0
+Parotid GSE40611,parotid,49,22189,21722,467,0.517,3,25,595.0
+Labial GSE40568,labial,13,21271,19741,1530,0.094,0,38,560.0
+Conjunctiva GSE311496,conjunctiva,37,579,576,3,0.498,3,0,25.0
