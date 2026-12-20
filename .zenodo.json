@@ -1,0 +1,67 @@
+{
+  "title": "A portable composition-correction workflow for bulk gland transcriptomes, validated across human lacrimal, conjunctival and salivary tissue",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Mei, Saoyi",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Qin, Lei",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Fan, Yuxin",
+      "affiliation": "Nanfang Hospital, Southern Medical University, Guangzhou 510515, China"
+    },
+    {
+      "name": "Wan, Lin",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Zhong, Huahong",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Jia, Huili",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Zhan, Chun",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Ying, Fangwei",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Yu, Li",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    },
+    {
+      "name": "Li, Ming",
+      "orcid": "0000-0002-0062-2390",
+      "affiliation": "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
+    }
+  ],
+  "description": "<p>Analysis code, compartment marker lists and derived result tables accompanying the manuscript \"A portable composition-correction workflow for bulk gland transcriptomes, validated across human lacrimal, conjunctival and salivary tissue\".</p><p>The repository reproduces the four compartment contrasts, the composition benchmark (crude versus composition-adjusted per-gene models), the target-ranking shift and the 25-protein panel comparison, together with Supplementary Table S13 (cross-gland matrix, 9 sheets).</p><p>Raw expression matrices are not redistributed here; they are available from GEO under the accessions listed in the repository README.</p>",
+  "keywords": [
+    "bulk transcriptome deconvolution",
+    "composition correction",
+    "lacrimal gland",
+    "conjunctiva",
+    "salivary gland",
+    "dry eye disease",
+    "reproducible workflow"
+  ],
+  "notes": "Funded by Shenzhen Eye Hospital, Affiliated to Southern Medical University.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/li-ming-1975/composition-gland-workflow",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
