@@ -5,7 +5,7 @@ lacrimal, conjunctival and salivary tissue.**
 
 [![DOI](https://zenodo.org/badge/github/1499302662.svg)](https://doi.org/10.5281/zenodo.25452929)
 
-Archived release v1.0.0: [10.5281/zenodo.25452930](https://doi.org/10.5281/zenodo.25452930) (concept DOI [10.5281/zenodo.25452929](https://doi.org/10.5281/zenodo.25452929) always resolves to the latest version).
+All versions are archived on Zenodo under the concept DOI [10.5281/zenodo.25452929](https://doi.org/10.5281/zenodo.25452929), which always resolves to the latest archived release. Cite that DOI when referring to the workflow as a whole; use the version DOI of a specific release when reproducing exact numbers.
 
 This repository accompanies the manuscript of the same title. It contains the analysis code, compartment
 marker lists and derived result tables that reproduce the four contrasts, the composition benchmark, the
