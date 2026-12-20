@@ -3,6 +3,10 @@
 **A portable composition-correction workflow for bulk gland transcriptomes, validated across human
 lacrimal, conjunctival and salivary tissue.**
 
+[![DOI](https://zenodo.org/badge/github/1499302662.svg)](https://doi.org/10.5281/zenodo.25452929)
+
+Archived release v1.0.0: [10.5281/zenodo.25452930](https://doi.org/10.5281/zenodo.25452930) (concept DOI [10.5281/zenodo.25452929](https://doi.org/10.5281/zenodo.25452929) always resolves to the latest version).
+
 This repository accompanies the manuscript of the same title. It contains the analysis code, compartment
 marker lists and derived result tables that reproduce the four contrasts, the composition benchmark, the
 target-ranking shift and the 25-protein panel comparison reported in the paper. Raw expression matrices are

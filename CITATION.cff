@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "A portable composition-correction workflow for bulk gland transcriptomes, validated across human lacrimal, conjunctival and salivary tissue"
 message: "If you use this software, please cite the Zenodo record."
 type: software
-version: v1.0
-date-released: 2026-12-16
+version: v1.0.0
+date-released: 2026-12-20
 authors:
   - given-names: Saoyi
     family-names: Mei
@@ -37,5 +37,5 @@ authors:
     orcid: "0000-0002-0062-2390"
     affiliation: "Shenzhen Eye Hospital, Affiliated to Southern Medical University, Shenzhen 518040, China"
 license: MIT
-# doi: 10.5281/zenodo.XXXXXXX   # fill in after Zenodo archive
-# url:  https://github.com/<your-org>/composition-gland-workflow
+doi: 10.5281/zenodo.25452929          # concept DOI, always points to the latest version
+url: https://github.com/li-ming-1975/composition-gland-workflow
