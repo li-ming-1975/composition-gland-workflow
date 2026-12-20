@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "A portable composition-correction workflow for bulk gland transcriptomes, validated across human lacrimal, conjunctival and salivary tissue"
 message: "If you use this software, please cite the Zenodo record."
 type: software
-version: v1.0.0
+version: v1.0.1
 date-released: 2026-12-20
 authors:
   - given-names: Saoyi
