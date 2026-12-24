@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""S18：中介、正对照模拟、组成-only 零模型、阈值扫描、最小可检测效应。"""
+"""S6：中介、正对照模拟、组成-only 零模型、阈值扫描、最小可检测效应。"""
 import os, json
 import pandas as pd
 import numpy as np
@@ -8,7 +8,7 @@ OUT = r"D:\new-chat\paradol\bioinfo\Paper3"
 rs = json.load(open(os.path.join(OUT, "revision_stats_v63.json"), encoding="utf-8"))
 ns = json.load(open(os.path.join(OUT, "nullsim_v63.json"), encoding="utf-8"))
 
-xls = os.path.join(OUT, "Supplementary_Table_S18_simulation_and_mediation.xlsx")
+xls = os.path.join(OUT, "Supplementary_Table_S6_simulation_and_mediation.xlsx")
 with pd.ExcelWriter(xls, engine="openpyxl") as w:
     # A 中介汇总
     rows = []

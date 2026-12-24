@@ -2,7 +2,7 @@
 
 Adds the material behind sections 3.8 to 3.17 and the reporting rule.
 
-- Supplementary Tables S14 to S21 (eight new workbooks).
+- Supplementary Tables S2 to S9 (eight new workbooks).
 - `survivor_check/`: command line package for the three checks, two input tables, 13 files, eight unit tests,
   published verdicts in `results/cards.md`.
 - Convention grid: 64 settings of equivalence band, sign rule, power threshold and alpha/power setting, with the
@@ -18,3 +18,7 @@ Adds the material behind sections 3.8 to 3.17 and the reporting rule.
 
 No analysis result reported in v1.0.1 changes. The 64-setting grid, the estimator routes and the EPIC run all
 leave the verdicts of the five candidates where they were, and that is the point of the release.
+
+## Unreleased: supplementary numbering
+
+The nine workbooks were renumbered from S13 to S21 down to S1 to S9 so that the series has no gap, sheets inside each workbook were renamed to a single A onward convention, and the notes sheet of S5 was moved to the last position. Every citation in the manuscript, the response letter and this repository follows the new numbers. No data changed.

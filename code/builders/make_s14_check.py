@@ -10,7 +10,7 @@ for k in ["114 parotid", "115 ", "zenodo.25452929", "25324392", "size-matched ra
     print(k, "->", txt.count(k))
 a = pd.read_csv(r"D:\new-chat\paradol\bioinfo\Paper3\permutation_null.csv")
 b = pd.read_csv(r"D:\new-chat\paradol\bioinfo\Paper3\specificity_partial_r2.csv")
-out = r"D:\new-chat\paradol\bioinfo\Paper3\Supplementary_Table_S14_null_calibration.xlsx"
+out = r"D:\new-chat\paradol\bioinfo\Paper3\Supplementary_Table_S2_null_calibration.xlsx"
 with pd.ExcelWriter(out, engine="openpyxl") as w:
     a.to_excel(w, sheet_name="A_random_marker_null", index=False)
     b.to_excel(w, sheet_name="B_increment_over_PC1", index=False)

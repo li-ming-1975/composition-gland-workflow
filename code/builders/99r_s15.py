@@ -1,6 +1,6 @@
 import pandas as pd, os
 OUT=r"D:\new-chat\paradol\bioinfo\Paper3"
-x=pd.ExcelFile(os.path.join(OUT,"Supplementary_Table_S15_comparator_adjustment.xlsx"))
+x=pd.ExcelFile(os.path.join(OUT,"Supplementary_Table_S3_comparator_adjustment.xlsx"))
 print(x.sheet_names)
 for sh in x.sheet_names:
     df=pd.read_excel(x,sheet_name=sh,header=None)

@@ -1,7 +1,7 @@
 import os, pandas as pd
 from openpyxl import load_workbook
 OUT=r"D:\new-chat\paradol\bioinfo\Paper3"
-src=os.path.join(OUT,"Supplementary_Table_S15_comparator_adjustment.xlsx")
+src=os.path.join(OUT,"Supplementary_Table_S3_comparator_adjustment.xlsx")
 A=pd.read_csv(os.path.join(OUT,"method_comparison_v6.csv"))
 A["dataset"]=A["dataset"].str.capitalize().str.replace("_GSE"," (GSE",regex=False).str.replace("Lacrimal","lacrimal").str.replace("Parotid","parotid").str.replace("Labial","labial")
 A["dataset"]=A["dataset"]+" )"
@@ -25,4 +25,4 @@ with pd.ExcelWriter(src,engine="openpyxl") as w:
     B.to_excel(w,sheet_name="B_axis_vs_scores",index=False)
     C.to_excel(w,sheet_name="C_histology",index=False)
     N.to_excel(w,sheet_name="D_notes",index=False)
-print("S15 rebuilt", A.shape)
+print("S3 rebuilt", A.shape)

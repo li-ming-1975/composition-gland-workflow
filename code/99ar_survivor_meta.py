@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""S19-B：五幸存基因跨三队列 meta 分析 + 固定权重复合评分的增量预测价值"""
+"""S7-B：五幸存基因跨三队列 meta 分析 + 固定权重复合评分的增量预测价值"""
 import os, json, importlib.util, numpy as np, pandas as pd
 from scipy import stats
 P3=r"D:\new-chat\paradol\bioinfo\Paper3"; ROOT=r"D:\new-chat\paradol\abpp"

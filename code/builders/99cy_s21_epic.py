@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Add the EPIC 1.1.7 comparison to Supplementary Table S21 as sheets F to H."""
+"""Add the EPIC 1.1.7 comparison to Supplementary Table S9 as sheets F to H."""
 import json
 import os
 
@@ -9,7 +9,7 @@ from openpyxl import load_workbook
 
 P = r"D:\new-chat\paradol\bioinfo\Paper3"
 EXT = os.path.join(P, "ext")
-XL = os.path.join(P, "Supplementary_Table_S21_conventions_and_estimator.xlsx")
+XL = os.path.join(P, "Supplementary_Table_S9_conventions_and_estimator.xlsx")
 
 types_tab = pd.read_csv(os.path.join(EXT, "EPIC_vs_ours_fractions.csv"))
 js = json.load(open(os.path.join(P, "epic_original_colon.json"), encoding="utf-8"))

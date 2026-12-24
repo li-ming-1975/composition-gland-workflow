@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v6.1：把两个独立复现队列写进正文、补充表 S17、回复稿与投稿信。"""
+"""v6.1：把两个独立复现队列写进正文、补充表 S5、回复稿与投稿信。"""
 import os, json, copy
 import pandas as pd
 from docx import Document
@@ -11,8 +11,8 @@ CAL = json.load(open(os.path.join(OUT, "replication_calibration_v6.json"), encod
 A, B = REPJ["GSE23117"], REPJ["GSE127952"]
 PAR = REPJ["parotid_reference"]
 
-# ---------------- S17 ----------------
-S17 = os.path.join(OUT, "Supplementary_Table_S17_replication.xlsx")
+# ---------------- S5 ----------------
+S5 = os.path.join(OUT, "Supplementary_Table_S5_replication.xlsx")
 rowsA = []
 for tag, r, cal, groups in [
         ("GSE23117", A, CAL["GSE23117"], "10 Sjögren (5 early, 3 moderate, 2 advanced) vs 4 non-Sjögren controls"),
@@ -76,12 +76,12 @@ notes = pd.DataFrame({"Item": [
     "99z_replication.py produces the per-gene tables; 99z4_permrep.py produces the permutation nulls.",
     "20261224"]})
 
-with pd.ExcelWriter(S17, engine="openpyxl") as w:
+with pd.ExcelWriter(S5, engine="openpyxl") as w:
     sA.to_excel(w, sheet_name="A_replication_metrics", index=False)
     sB.to_excel(w, sheet_name="B_survivor_transport", index=False)
     sC.to_excel(w, sheet_name="C_permutation_null", index=False)
     notes.to_excel(w, sheet_name="D_notes", index=False)
-print("S17", round(os.path.getsize(S17) / 1024, 1), "KB")
+print("S5", round(os.path.getsize(S5) / 1024, 1), "KB")
 
 # ---------------- manuscript ----------------
 SRC = os.path.join(OUT, "Manuscript_composition_workflow_v6_20261224.docx")
@@ -177,7 +177,7 @@ r2 = ("The five parotid survivors did not carry over. None reached p_adj < 0.05 
       "cohort and three of five in the other, and none cleared a controlled threshold. A contrast of 14 samples can "
       "rule out transport of a large effect but not one of the size estimated in parotid tissue, so these cohorts "
       "speak to transportability: the five genes stay hypotheses outside the gland in which they were found. "
-      "Supplementary Table S17 gives the metrics and the per-gene values.")
+      "Supplementary Table S5 gives the metrics and the per-gene values.")
 clone_before(cap, r2, res_ref)
 
 # 4. limitations
@@ -199,8 +199,8 @@ da = find(startswith="Data availability:")
 t = da.text.replace(
     "GSE105149, GSE40611, GSE40568, GSE311496, GSE173808 and GSE199208 are available at GEO.",
     "GSE105149, GSE40611, GSE40568, GSE311496, GSE173808, GSE199208, GSE23117 and GSE127952 are available at GEO.")
-t = t.replace("the denominator, permutation and sensitivity tables (Supplementary Table S16)",
-              "the denominator, permutation and sensitivity tables (Supplementary Table S16) and the replication metrics (Supplementary Table S17)")
+t = t.replace("the denominator, permutation and sensitivity tables (Supplementary Table S4)",
+              "the denominator, permutation and sensitivity tables (Supplementary Table S4) and the replication metrics (Supplementary Table S5)")
 set_text(da, t)
 
 # 6. Table 1 rows
@@ -264,8 +264,8 @@ paras = [
  "CPSF2、HERPUD1、KLHL9 保持符号但 p_adj 在 0.69 至 0.92，POU6F1 反向；GSE127952 里 CPSF2 变动最大（d_adj=+1.02，调整前 p=0.029，p_adj=0.16），"
  "HERPUD1、KLHL9 保持符号，POU6F1 与 XDH 反向。符号一致为一套 4/5、另一套 3/5。",
  "修改位置：新增 2.11（队列与判据）、新增 3.8（上述两层结果）、表 1 增 GSE23117 与 GSE127952 两行、5. Limitations 原“未经独立队列核对”一句改为实测结果与效能上限、"
- "Data availability 增列两个 GEO 号与 S17、2.6 增列代码 99z 与 99z4、摘要 Results 末句增“none of the five replicated in two independent minor salivary gland cohorts”。"
- "新增 Supplementary Table S17（A 指标、B 五基因逐队列、C 置换零分布、D 溯源）。",
+ "Data availability 增列两个 GEO 号与 S5、2.6 增列代码 99z 与 99z4、摘要 Results 末句增“none of the five replicated in two independent minor salivary gland cohorts”。"
+ "新增 Supplementary Table S5（A 指标、B 五基因逐队列、C 置换零分布、D 溯源）。",
  "这一处按如实降级处理：不复现就写不复现，不写成部分复现。14 例的对照只能排除大效应的转移，不能排除与腮腺同等大小的效应，"
  "所以正文的说法是“五个基因在腮腺之外仍是假设”，而不是“五个基因被证伪”。",
 ]

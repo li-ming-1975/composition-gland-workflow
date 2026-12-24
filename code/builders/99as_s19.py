@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""S19：参考基反卷积与幸存基因检验"""
+"""S7：参考基反卷积与幸存基因检验"""
 import os, json, pandas as pd, numpy as np
 from openpyxl.styles import Font, Alignment
 P3=r"D:\new-chat\paradol\bioinfo\Paper3"
 rd=lambda n: json.load(open(os.path.join(P3,n),encoding="utf-8"))
 R=rd("refdeconv_v63.json"); V=rd("survivor_meta_v63.json")
-out=os.path.join(P3,"Supplementary_Table_S19_reference_deconvolution_and_survivors.xlsx")
+out=os.path.join(P3,"Supplementary_Table_S7_reference_deconvolution_and_survivors.xlsx")
 
 A1=pd.DataFrame([
  ("单细胞来源","GSE164403 泪腺组织，%d 细胞，%d 供体"%(R["cells"],R["donors"])),
@@ -38,10 +38,10 @@ M=pd.read_csv(os.path.join(P3,"survivor_meta_long.csv"))
 S=pd.read_csv(os.path.join(P3,"survivor_meta_summary.csv"))
 I=pd.read_csv(os.path.join(P3,"survivor_increment_auc.csv"))
 note=pd.DataFrame([
- ("S19-A1/A2","同器官参考基反卷积。签名矩阵由 1,536 个泪腺单细胞构建，6 个细胞类型，未归类的 455 个细胞不参与伪 bulk。"),
- ("S19-B","把同一矩阵用于腮腺，NNLS 返回各型比例相同的退化解（中位恰为 1/6），故跨腺体不成立；正文据此只报同器官结果。"),
- ("S19-C","五幸存基因在三复现队列的 d_adj 与 p_adj 来自 T_GSE23117_v6.csv、T_GSE127952_v6.csv、T_GSE154926_v61.csv；合并用 Stouffer（等权与 √n 加权）与 Fisher。"),
- ("S19-D","复合评分权重取腮腺发现队列 d_adj 的符号（CPSF2/HERPUD1/KLHL9/XDH 为 +，POU6F1 为 −），在三队列内独立标准化后求均值；ΔAUC 为 5 折交叉验证重复 100 次的组成模型与组成+评分模型之差，括号内为 2.5–97.5 分位。"),
+ ("S7-A1/A2","同器官参考基反卷积。签名矩阵由 1,536 个泪腺单细胞构建，6 个细胞类型，未归类的 455 个细胞不参与伪 bulk。"),
+ ("S7-B","把同一矩阵用于腮腺，NNLS 返回各型比例相同的退化解（中位恰为 1/6），故跨腺体不成立；正文据此只报同器官结果。"),
+ ("S7-C","五幸存基因在三复现队列的 d_adj 与 p_adj 来自 T_GSE23117_v6.csv、T_GSE127952_v6.csv、T_GSE154926_v61.csv；合并用 Stouffer（等权与 √n 加权）与 Fisher。"),
+ ("S7-D","复合评分权重取腮腺发现队列 d_adj 的符号（CPSF2/HERPUD1/KLHL9/XDH 为 +，POU6F1 为 −），在三队列内独立标准化后求均值；ΔAUC 为 5 折交叉验证重复 100 次的组成模型与组成+评分模型之差，括号内为 2.5–97.5 分位。"),
  ("样本量","GSE23117 14 例（10 SS / 4 非 SS 对照）、GSE127952 14 例（8 pSS / 6 HV）、GSE154926 50 例（43 pSS / 7 HV）。"),
  ("代码","99aq_refdeconv.py、99ar_survivor_meta.py。"),
  ("性质","本表为模拟与二次分析，不构成新的实验证据；样本量小，结论限于质量监测，不作外推。")],columns=["表","说明"])

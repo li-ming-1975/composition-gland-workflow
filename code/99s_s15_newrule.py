@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""按 v6 剔除规则与全分母口径重算 S15 对照臂（泪腺/腮腺/唇腺）"""
+"""按 v6 剔除规则与全分母口径重算 S3 对照臂（泪腺/腮腺/唇腺）"""
 import os, importlib.util
 import numpy as np, pandas as pd
 from scipy import stats

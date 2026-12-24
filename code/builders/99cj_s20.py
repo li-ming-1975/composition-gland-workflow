@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Build Supplementary Table S20 (external colon example + marker-null calibration)."""
+"""Build Supplementary Table S8 (external colon example + marker-null calibration)."""
 import json
 import os
 import pandas as pd
 
 SRC = r"D:\new-chat\paradol\bioinfo\Paper3"
-OUT = os.path.join(SRC, "Supplementary_Table_S20_external_and_calibration.xlsx")
+OUT = os.path.join(SRC, "Supplementary_Table_S8_external_and_calibration.xlsx")
 
 ext = json.load(open(os.path.join(SRC, "external_colon_uc.json"), encoding="utf-8"))
 top = pd.read_csv(os.path.join(SRC, "external_colon_uc_top100.csv"))

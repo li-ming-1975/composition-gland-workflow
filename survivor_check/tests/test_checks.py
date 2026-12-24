@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Reproduction of the five survivor cards in Supplementary Table S19 K."""
+"""Reproduction of the five survivor cards in Supplementary Table S7 K."""
 import unittest
 
 from survivor_check.checks import Card, CohortResult, assess

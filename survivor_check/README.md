@@ -51,7 +51,7 @@ Output: `results/cards.md` for reading and `results/cards.json` for downstream
 use. The process exits 0 when at least one card passes and 1 otherwise, so it
 can gate a pipeline step.
 
-## Reproducing the five cards of Supplementary Table S19 K
+## Reproducing the five cards of Supplementary Table S7 K
 
 ```
 gene      composition   effect/MDE            signs  verdict
@@ -79,7 +79,7 @@ and on the variance of the phenotype, and it is not estimated here.
 The composition term is the least stable input. Under four estimation routes and
 500 donor resamplings on the lacrimal signature its 95% interval crosses the band
 for every one of the five genes, and 26 of 99 non-survivor transcripts change
-band membership between routes (Supplementary Table S21 C and D). Supplying
+band membership between routes (Supplementary Table S9 C and D). Supplying
 `comp_lo` and `comp_hi` is the honest way to use the composition item: it then
 reports `UNRESOLVED` rather than a pass it cannot defend. The verdict in these
 five cards rests on the power item, which has no free parameter.

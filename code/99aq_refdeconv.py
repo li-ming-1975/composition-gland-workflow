@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""S19-A：参考基反卷积（同器官单细胞签名 + NNLS）与跨腺体迁移检验"""
+"""S7-A：参考基反卷积（同器官单细胞签名 + NNLS）与跨腺体迁移检验"""
 import os, json, importlib.util, numpy as np, pandas as pd
 from scipy import stats
 from scipy.optimize import nnls

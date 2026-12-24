@@ -15,7 +15,7 @@ listed below.
 
 ## What v1.1.0 adds over v1.0.1
 
-- Supplementary Tables S14 to S21, nine additional workbooks beyond S13.
+- Supplementary Tables S1 to S9, one workbook each, numbered without a gap.
 - `survivor_check/`, the self-contained package for the three checks of section 3.14, with eight unit tests.
 - The convention grid over 64 settings of band, sign rule, power threshold and alpha/power setting, and the
   four estimator routes with 500 donor resamplings (`derived_tables/sensitivity_*.csv`,
@@ -32,13 +32,13 @@ listed below.
 code/                analysis scripts named in Methods 2.4 to 2.13
   data_prep/         download and inspection of the public GEO series
   figures/           Figures 1 to 3
-  builders/          workbooks for Supplementary Tables S14 to S21
+  builders/          workbooks for Supplementary Tables S2 to S9
   external/          colon example: EPIC reference matrix, run_epic_colon.R, export_colon_matrix.py,
                      ext1.py, strat2.py
 survivor_check/      command line package for the three checks, with data, results and tests
 marker_lists/        compartment marker gene sets used by the scoring framework
 derived_tables/      per-sample scores, per-gene results, convention grid, estimator routes, EPIC outputs
-supplementary/       Supplementary Tables S13 to S21
+supplementary/       Supplementary Tables S1 to S9
 docs/TABLE_MAP.md    manuscript item -> file -> script
 ```
 
@@ -87,18 +87,18 @@ default to the repository root. Set it to the directory holding the downloaded G
 5. `code/86a_D_submandibular_reference.py`, then `code/86_D_cross_gland_matrix.py`, builds the cross-gland
    matrix, the rank shifts and the normal submandibular reference (section 3.6).
 6. `code/81_D_panel_table.py` produces the 25-protein panel table (section 3.5).
-7. `code/87_D_build_xlsx.py` assembles Supplementary Table S13.
+7. `code/87_D_build_xlsx.py` assembles Supplementary Table S1.
 8. `code/99i_supp_tables.py`, `code/99e_review_analyses.py` and `code/99f_revision_numbers.py` produce the
-   permutation calibration, the comparator adjustments and Supplementary Table S16.
+   permutation calibration, the comparator adjustments and Supplementary Table S4.
 9. Replication cohorts: `code/99z_replication.py`, `code/99z4_permrep.py`, `code/99zf_gse154926.py`,
-   `code/99zg_muscle_sens.py` (section 3.8, Supplementary Table S17).
+   `code/99zg_muscle_sens.py` (section 3.8, Supplementary Table S5).
 10. Simulations and mediation: `code/99ak_sim_mediation.py`, `code/99al_nullsim.py` (sections 3.9, 3.13,
-    Supplementary Table S18).
+    Supplementary Table S6).
 11. Reference and single cell: `code/99aq_refdeconv.py`, `code/99ar_survivor_meta.py`, `code/99ay_pss_epi.py`,
-    `code/99bb_bydonor.py`, `code/99bc_bydonor_read.py` (sections 3.10 to 3.13, Supplementary Table S19).
+    `code/99bb_bydonor.py`, `code/99bc_bydonor_read.py` (sections 3.10 to 3.13, Supplementary Table S7).
 12. Conventions, estimator and external tissue: `code/99cn_robust.py`, `code/99cw_epic_compare.py`,
     `code/99cz_epic_band.py`, and in R `code/external/run_epic_colon.R` with `code/external/export_colon_matrix.py`
-    (sections 3.15 to 3.17, Supplementary Tables S20 and S21).
+    (sections 3.15 to 3.17, Supplementary Tables S8 and S9).
 
 `code/figures/` draws Figures 1 to 3 from the tables in `derived_tables/`.
 
@@ -134,30 +134,30 @@ are analysed.
 - `D_newly_emerged_targets.csv` - genes reaching significance only after adjustment.
 - `D_submandibular_reference.csv`, `D_submandibular_scores.csv`, `D_submandibular_medians.json` - normal SMG reference.
 - `sensitivity_conventions.csv` - the 64-cell grid of band, sign rule, power threshold and alpha/power setting
-  (Supplementary Table S21 A).
-- `sensitivity_binding.csv` - which item binds the verdict in each cell (S21 B).
+  (Supplementary Table S9 A).
+- `sensitivity_binding.csv` - which item binds the verdict in each cell (S9 B).
 - `robust_lambda_variants.csv`, `robust_lambda_bootstrap.csv`, `robustness_v72.json` - composition term under
-  four estimation routes and 500 donor resamplings (S21 C, D).
+  four estimation routes and 500 donor resamplings (S9 C, D).
 - `external_colon_uc.json`, `external_colon_uc_fractions.csv`, `external_colon_uc_top100.csv` - external tissue
-  example (S20).
+  example (S8).
 - `epic_original_colon.json`, `epic_lambda_agreement.json`, `EPIC_original_colon_fractions.csv`,
   `EPIC_vs_ours_fractions.csv`, `colon_group.csv` - the EPIC 1.1.7 run and its comparison with our estimator
-  (S21 F to H).
+  (S9 F to H).
 - `stratified_marker_null.json` - expression-stratified marker null (section 3.16).
 
 ## Supplementary tables (`supplementary/`)
 
 | File | Content | Builder |
 |---|---|---|
-| S13_cross_gland_matrix | per-gene crude and adjusted statistics, ranks, 9 sheets | `code/87_D_build_xlsx.py` |
-| S14_null_calibration | composition R2 against random and stratified marker sets | `code/builders/make_s14_check.py` |
-| S15_comparator_adjustment | principal component, surrogate variable and RUV adjustments | `code/builders/99r_s15.py`, `99t_s15_rebuild.py` |
-| S16_denominators_and_calibration | denominators, permutation calibration, sensitivity analyses | `code/builders/99i_supp_tables.py` |
-| S17_replication | three replication cohorts and the sixth-score sensitivity | `code/builders/99ab_v61.py` |
-| S18_simulation_and_mediation | composition-only null, spike-in power, mediation | `code/builders/99am_s18.py` |
-| S19_reference_deconvolution_and_survivors | reference estimate, cross-cohort combination, single cell, three checks | `code/builders/99as_s19.py` |
-| S20_external_and_calibration | colon example and marker null | `code/builders/99cj_s20.py` |
-| S21_conventions_and_estimator | convention grid, estimator routes, bootstrap, EPIC run | `code/builders/99co_s21.py`, `99cy_s21_epic.py` |
+| S1_cross_gland_matrix | per-gene crude and adjusted statistics, ranks, 9 sheets | `code/87_D_build_xlsx.py` |
+| S2_null_calibration | composition R2 against random and stratified marker sets | `code/builders/make_s14_check.py` |
+| S3_comparator_adjustment | principal component, surrogate variable and RUV adjustments | `code/builders/99r_s15.py`, `99t_s15_rebuild.py` |
+| S4_denominators_and_calibration | denominators, permutation calibration, sensitivity analyses | `code/builders/99i_supp_tables.py` |
+| S5_replication | three replication cohorts and the sixth-score sensitivity | `code/builders/99ab_v61.py` |
+| S6_simulation_and_mediation | composition-only null, spike-in power, mediation | `code/builders/99am_s18.py` |
+| S7_reference_deconvolution_and_survivors | reference estimate, cross-cohort combination, single cell, three checks | `code/builders/99as_s19.py` |
+| S8_external_and_calibration | colon example and marker null | `code/builders/99cj_s20.py` |
+| S9_conventions_and_estimator | convention grid, estimator routes, bootstrap, EPIC run | `code/builders/99co_s21.py`, `99cy_s21_epic.py` |
 
 `docs/TABLE_MAP.md` gives the same mapping at the level of individual manuscript items.
 

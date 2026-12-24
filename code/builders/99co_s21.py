@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Build Supplementary Table S21: conventions grid + estimator robustness."""
+"""Build Supplementary Table S9: conventions grid + estimator robustness."""
 import json
 import os
 import pandas as pd
 
 P3 = r"D:\new-chat\paradol\bioinfo\Paper3"
-OUT = os.path.join(P3, "Supplementary_Table_S21_conventions_and_estimator.xlsx")
+OUT = os.path.join(P3, "Supplementary_Table_S9_conventions_and_estimator.xlsx")
 
 sens = pd.read_csv(os.path.join(P3, "sensitivity_conventions.csv"))
 bind = pd.read_csv(os.path.join(P3, "sensitivity_binding.csv"))
