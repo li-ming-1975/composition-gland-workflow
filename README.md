@@ -15,7 +15,7 @@ listed below.
 
 ## What v1.1.0 adds over v1.0.1
 
-- Supplementary Tables S1 to S9, one workbook each, numbered without a gap.
+- Supplementary Tables S1 to S10, one workbook each, numbered without a gap. S10 records the search of public human lacrimal series that establishes there is no second lacrimal cohort with controls.
 - `survivor_check/`, the self-contained package for the three checks of section 3.14, with eight unit tests.
 - The convention grid over 64 settings of band, sign rule, power threshold and alpha/power setting, and the
   four estimator routes with 500 donor resamplings (`derived_tables/sensitivity_*.csv`,
@@ -38,7 +38,7 @@ code/                analysis scripts named in Methods 2.4 to 2.13
 survivor_check/      command line package for the three checks, with data, results and tests
 marker_lists/        compartment marker gene sets used by the scoring framework
 derived_tables/      per-sample scores, per-gene results, convention grid, estimator routes, EPIC outputs
-supplementary/       Supplementary Tables S1 to S9
+supplementary/       Supplementary Tables S1 to S10
 docs/TABLE_MAP.md    manuscript item -> file -> script
 ```
 

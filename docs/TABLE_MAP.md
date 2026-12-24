@@ -30,3 +30,4 @@ that writes it. Section numbers refer to the manuscript.
 
 Numbers quoted in the text but not carried by a file above are the direct output of the named script and are
 printed to its standard output when it is run.
+| S10 | search log and screening of 30 public human lacrimal series | `supplementary/Supplementary_Table_S10_geo_search.xlsx` | `code/99dz_s10.py` |
