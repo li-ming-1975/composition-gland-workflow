@@ -1,0 +1,89 @@
+{
+ "n_genes": 100,
+ "band_agreement": 41,
+ "spearman_genes": 0.891137113711371,
+ "median_epic": 1.2856081395284,
+ "median_ours": 0.9615876522588389,
+ "in_band_epic": 42,
+ "in_band_ours": 55,
+ "both": 19,
+ "types": [
+  {
+   "type": "Bcells",
+   "epic_uc": 0.12852278552891083,
+   "epic_ctrl": 0.09489619358994804,
+   "epic_p": 0.3674946773280172,
+   "ours_uc": 0.11993883947928813,
+   "ours_ctrl": 0.1511335804235784,
+   "ours_p": 0.332013755604493,
+   "same_direction": false,
+   "spearman_samples": 0.7716272140407033
+  },
+  {
+   "type": "CAFs",
+   "epic_uc": 0.1434349470299918,
+   "epic_ctrl": 0.04077107623647972,
+   "epic_p": 1.886705631894329e-08,
+   "ours_uc": 0.19478880391037334,
+   "ours_ctrl": 0.04194444846707313,
+   "ours_p": 0.00017316103131805215,
+   "same_direction": true,
+   "spearman_samples": 0.8748168047900643
+  },
+  {
+   "type": "CD4_Tcells",
+   "epic_uc": 0.5331422005479485,
+   "epic_ctrl": 0.6129324349402245,
+   "epic_p": 0.0023423404358294134,
+   "ours_uc": 0.11894717044975071,
+   "ours_ctrl": 0.2243770725394715,
+   "ours_p": 0.02090852172700525,
+   "same_direction": true,
+   "spearman_samples": 0.3316994051874853
+  },
+  {
+   "type": "CD8_Tcells",
+   "epic_uc": 0.06869953286416138,
+   "epic_ctrl": 0.15673046669731505,
+   "epic_p": 2.8256510353554356e-06,
+   "ours_uc": 0.11262511136656268,
+   "ours_ctrl": 0.16395174817531075,
+   "ours_p": 0.08846855877772736,
+   "same_direction": true,
+   "spearman_samples": -0.03759011453117875
+  },
+  {
+   "type": "Endothelial",
+   "epic_uc": 0.10545003093301708,
+   "epic_ctrl": 0.08665650022764858,
+   "epic_p": 0.08631740882849118,
+   "ours_uc": 0.1632154395890634,
+   "ours_ctrl": 0.17722202459024086,
+   "ours_p": 0.7685300116903859,
+   "same_direction": false,
+   "spearman_samples": 0.6880277595092118
+  },
+  {
+   "type": "Macrophages",
+   "epic_uc": 0.02075048964599117,
+   "epic_ctrl": 0.008013325717218288,
+   "epic_p": 8.774808608616547e-06,
+   "ours_uc": 0.1784638891451875,
+   "ours_ctrl": 0.07362352143613299,
+   "ours_p": 4.430972331499769e-05,
+   "same_direction": true,
+   "spearman_samples": 0.7405405405405406
+  },
+  {
+   "type": "NKcells",
+   "epic_uc": 1.3449979223311576e-08,
+   "epic_ctrl": 2.591165898930439e-09,
+   "epic_p": 0.041581938898675036,
+   "ours_uc": 0.1120207460597743,
+   "ours_ctrl": 0.16774760436819236,
+   "ours_p": 0.16127990286648597,
+   "same_direction": false,
+   "spearman_samples": 0.03985566107369517
+  }
+ ]
+}

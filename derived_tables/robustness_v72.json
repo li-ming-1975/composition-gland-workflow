@@ -1,0 +1,91 @@
+{
+ "conventions": {
+  "grid_rows": 64,
+  "cells_with_any_pass": 4,
+  "crisp": {
+   "rho_max": 0.6755107560081793,
+   "strict_alpha_beta_scale": 1.303,
+   "rho_max_strict": 0.519,
+   "band_halfwidth_for_cpsf2": 1.342,
+   "band_halfwidth_for_herpud1": 1.457
+  }
+ },
+ "estimator": {
+  "variants": [
+   "V1_centered_nnls",
+   "V2_logscale_nnls",
+   "V3_ridge_nnls",
+   "V4_marker_scores"
+  ],
+  "lam": {
+   "CPSF2": {
+    "V1_centered_nnls": 1.535,
+    "V2_logscale_nnls": 1.223,
+    "V3_ridge_nnls": 1.535,
+    "V4_marker_scores": 0.944
+   },
+   "HERPUD1": {
+    "V1_centered_nnls": 0.681,
+    "V2_logscale_nnls": 0.782,
+    "V3_ridge_nnls": 0.681,
+    "V4_marker_scores": 0.66
+   },
+   "KLHL9": {
+    "V1_centered_nnls": 1.117,
+    "V2_logscale_nnls": 0.995,
+    "V3_ridge_nnls": 1.118,
+    "V4_marker_scores": 2.344
+   },
+   "POU6F1": {
+    "V1_centered_nnls": 1.167,
+    "V2_logscale_nnls": 1.394,
+    "V3_ridge_nnls": 1.167,
+    "V4_marker_scores": 1.511
+   },
+   "XDH": {
+    "V1_centered_nnls": 1.007,
+    "V2_logscale_nnls": 0.782,
+    "V3_ridge_nnls": 1.008,
+    "V4_marker_scores": 0.631
+   }
+  },
+  "band_membership_by_gene": {
+   "CPSF2": "2/4",
+   "HERPUD1": "0/4",
+   "KLHL9": "3/4",
+   "POU6F1": "2/4",
+   "XDH": "2/4"
+  },
+  "relative_spread": {
+   "CPSF2": 0.428,
+   "HERPUD1": 0.179,
+   "KLHL9": 1.208,
+   "POU6F1": 0.269,
+   "XDH": 0.422
+  },
+  "top100_band_flip": 26,
+  "top100_n": 99,
+  "boot_ci": {
+   "CPSF2": [
+    0.535,
+    14.229
+   ],
+   "HERPUD1": [
+    0.386,
+    1.431
+   ],
+   "KLHL9": [
+    0.659,
+    1.847
+   ],
+   "POU6F1": [
+    0.458,
+    3.146
+   ],
+   "XDH": [
+    0.691,
+    1.452
+   ]
+  }
+ }
+}

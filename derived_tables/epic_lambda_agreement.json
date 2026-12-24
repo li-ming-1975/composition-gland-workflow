@@ -1,0 +1,10 @@
+{
+ "n": 100,
+ "agreement": 41,
+ "epic_in": 42,
+ "ours_in": 55,
+ "both": 19,
+ "spearman": 0.891137113711371,
+ "median_epic": 1.2856081395284,
+ "median_ours": 0.9615876522588389
+}

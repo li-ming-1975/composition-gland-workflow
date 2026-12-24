@@ -1,0 +1,56 @@
+{
+ "lacrimal": {
+  "samples": 49,
+  "genes": 22189,
+  "n_marker": [
+   13,
+   10,
+   8,
+   16,
+   8
+  ],
+  "observed": 0.378,
+  "null_random_median": 0.395,
+  "null_random_q95": 0.471,
+  "null_strat_median": 0.457,
+  "null_strat_q95": 0.509,
+  "p_vs_random": 0.62,
+  "p_vs_strat": 0.925
+ },
+ "parotid": {
+  "samples": 49,
+  "genes": 22189,
+  "n_marker": [
+   16,
+   10,
+   8,
+   16,
+   8
+  ],
+  "observed": 0.404,
+  "null_random_median": 0.408,
+  "null_random_q95": 0.458,
+  "null_strat_median": 0.433,
+  "null_strat_q95": 0.474,
+  "p_vs_random": 0.535,
+  "p_vs_strat": 0.785
+ },
+ "labial": {
+  "samples": 13,
+  "genes": 21877,
+  "n_marker": [
+   10,
+   10,
+   8,
+   16,
+   8
+  ],
+  "observed": 0.505,
+  "null_random_median": 0.622,
+  "null_random_q95": 0.714,
+  "null_strat_median": 0.643,
+  "null_strat_q95": 0.728,
+  "p_vs_random": 0.915,
+  "p_vs_strat": 0.94
+ }
+}

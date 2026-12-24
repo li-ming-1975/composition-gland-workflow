@@ -1,0 +1,180 @@
+{
+ "n_case": 24,
+ "n_ctrl": 12,
+ "genes": 21755,
+ "fdr_raw": 6512,
+ "nominal_raw": 8568,
+ "composition": [
+  {
+   "cell": "Bcells",
+   "case": 0.1199,
+   "ctrl": 0.1511,
+   "p": 0.5797
+  },
+  {
+   "cell": "CAFs",
+   "case": 0.1948,
+   "ctrl": 0.0419,
+   "p": 0.0002
+  },
+  {
+   "cell": "CD4_Tcells",
+   "case": 0.1189,
+   "ctrl": 0.2244,
+   "p": 0.0274
+  },
+  {
+   "cell": "CD8_Tcells",
+   "case": 0.1126,
+   "ctrl": 0.164,
+   "p": 0.0458
+  },
+  {
+   "cell": "Endothelial",
+   "case": 0.1632,
+   "ctrl": 0.1772,
+   "p": 0.6128
+  },
+  {
+   "cell": "Macrophages",
+   "case": 0.1785,
+   "ctrl": 0.0736,
+   "p": 0.0001
+  },
+  {
+   "cell": "NKcells",
+   "case": 0.112,
+   "ctrl": 0.1677,
+   "p": 0.2444
+  }
+ ],
+ "lam_min": 0.530121768251638,
+ "lam_max": 4.643971038581776,
+ "top100_same_dir": 74,
+ "top100_in_band": 55,
+ "top100_out_band": 45,
+ "top100_comp_ge_80pct": 2,
+ "corr_obs_comp": 0.13612630495241512,
+ "top100_head": [
+  {
+   "gene": "ANKH",
+   "obs_log2fc": -1.415,
+   "comp_ratio": 0.813,
+   "p": 0.0,
+   "comp_log2": -0.299,
+   "same_dir": true,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "RMDN2",
+   "obs_log2fc": -2.654,
+   "comp_ratio": 1.64,
+   "p": 0.0,
+   "comp_log2": 0.714,
+   "same_dir": false,
+   "compo_in_band": false,
+   "explained": false
+  },
+  {
+   "gene": "DHRS11",
+   "obs_log2fc": -3.018,
+   "comp_ratio": 0.612,
+   "p": 0.0,
+   "comp_log2": -0.709,
+   "same_dir": true,
+   "compo_in_band": false,
+   "explained": false
+  },
+  {
+   "gene": "MLKL",
+   "obs_log2fc": 1.616,
+   "comp_ratio": 0.833,
+   "p": 0.0,
+   "comp_log2": -0.264,
+   "same_dir": false,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "PANK3",
+   "obs_log2fc": -1.337,
+   "comp_ratio": 0.701,
+   "p": 0.0,
+   "comp_log2": -0.513,
+   "same_dir": true,
+   "compo_in_band": false,
+   "explained": false
+  },
+  {
+   "gene": "ANXA1",
+   "obs_log2fc": 4.525,
+   "comp_ratio": 1.107,
+   "p": 0.0,
+   "comp_log2": 0.147,
+   "same_dir": true,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "PCK1",
+   "obs_log2fc": -4.483,
+   "comp_ratio": 0.66,
+   "p": 0.0,
+   "comp_log2": -0.599,
+   "same_dir": true,
+   "compo_in_band": false,
+   "explained": false
+  },
+  {
+   "gene": "RHOU",
+   "obs_log2fc": -2.652,
+   "comp_ratio": 0.953,
+   "p": 0.0,
+   "comp_log2": -0.069,
+   "same_dir": true,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "SAMD9L",
+   "obs_log2fc": 2.031,
+   "comp_ratio": 0.948,
+   "p": 0.0,
+   "comp_log2": -0.077,
+   "same_dir": false,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "SLC25A34",
+   "obs_log2fc": -2.812,
+   "comp_ratio": 0.867,
+   "p": 0.0,
+   "comp_log2": -0.206,
+   "same_dir": true,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "ZFP91",
+   "obs_log2fc": -0.706,
+   "comp_ratio": 0.971,
+   "p": 0.0,
+   "comp_log2": -0.042,
+   "same_dir": true,
+   "compo_in_band": true,
+   "explained": false
+  },
+  {
+   "gene": "PHLPP2",
+   "obs_log2fc": -2.774,
+   "comp_ratio": 0.775,
+   "p": 0.0,
+   "comp_log2": -0.368,
+   "same_dir": true,
+   "compo_in_band": false,
+   "explained": false
+  }
+ ]
+}

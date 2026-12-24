@@ -11,6 +11,7 @@ Current identifiers
 | Concept DOI (cite the workflow) | 10.5281/zenodo.25452929 |
 | v1.0.0 version DOI | 10.5281/zenodo.25452930 |
 | v1.0.1 version DOI | 10.5281/zenodo.25453192 |
+| v1.1.0 version DOI | assigned when the release is archived (record follows the v1.1.0 release) |
 
 ## When to cut a release
 

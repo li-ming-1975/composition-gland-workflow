@@ -1,0 +1,86 @@
+[
+ {
+  "gene": "CPSF2",
+  "comp_ratio": 0.745,
+  "comp_lo": null,
+  "comp_hi": null,
+  "comp_status": "FAIL",
+  "effect_over_mde": 0.6755107560081793,
+  "best_cohort": "GSE127952",
+  "signs_agree": 2,
+  "n_cohorts": 3,
+  "verdict": "FAIL",
+  "reasons": [
+   "composition_term_0.74_fold",
+   "effect_0.68_of_mde",
+   "sign_in_2_of_3_cohorts"
+  ]
+ },
+ {
+  "gene": "HERPUD1",
+  "comp_ratio": 1.457,
+  "comp_lo": null,
+  "comp_hi": null,
+  "comp_status": "FAIL",
+  "effect_over_mde": 0.2379063413513959,
+  "best_cohort": "GSE127952",
+  "signs_agree": 2,
+  "n_cohorts": 3,
+  "verdict": "FAIL",
+  "reasons": [
+   "composition_term_1.46_fold",
+   "effect_0.24_of_mde",
+   "sign_in_2_of_3_cohorts"
+  ]
+ },
+ {
+  "gene": "KLHL9",
+  "comp_ratio": 0.632,
+  "comp_lo": null,
+  "comp_hi": null,
+  "comp_status": "FAIL",
+  "effect_over_mde": 0.43906789594102513,
+  "best_cohort": "GSE154926",
+  "signs_agree": 2,
+  "n_cohorts": 3,
+  "verdict": "FAIL",
+  "reasons": [
+   "composition_term_0.63_fold",
+   "effect_0.44_of_mde",
+   "sign_in_2_of_3_cohorts"
+  ]
+ },
+ {
+  "gene": "POU6F1",
+  "comp_ratio": 0.568,
+  "comp_lo": null,
+  "comp_hi": null,
+  "comp_status": "FAIL",
+  "effect_over_mde": 0.2382408922391071,
+  "best_cohort": "GSE23117",
+  "signs_agree": 2,
+  "n_cohorts": 3,
+  "verdict": "FAIL",
+  "reasons": [
+   "composition_term_0.57_fold",
+   "effect_0.24_of_mde",
+   "sign_in_2_of_3_cohorts"
+  ]
+ },
+ {
+  "gene": "XDH",
+  "comp_ratio": 1.191,
+  "comp_lo": null,
+  "comp_hi": null,
+  "comp_status": "PASS",
+  "effect_over_mde": 0.5485137703376621,
+  "best_cohort": "GSE127952",
+  "signs_agree": 1,
+  "n_cohorts": 3,
+  "verdict": "FAIL",
+  "reasons": [
+   "effect_0.55_of_mde",
+   "sign_in_1_of_3_cohorts"
+  ]
+ }
+]
